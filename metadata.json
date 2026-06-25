@@ -1,0 +1,6 @@
+{
+  "name": "ប្រព័ន្ធគ្រប់គ្រងរោងចក្រ",
+  "description": "ប្រព័ន្ធគ្រប់គ្រងរោងចក្រទំនើប (Factory Management System) សម្រាប់គ្រប់គ្រងបុគ្គលិក វត្តមាន ផលិតកម្ម ស្តុក ម៉ាស៊ីន អ្នកផ្គត់ផ្គង់ និងការបញ្ជាទិញ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
